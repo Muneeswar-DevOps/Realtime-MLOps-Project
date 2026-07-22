@@ -1,5 +1,4 @@
-data/*
-!data/*.dvc
+data
 models/*.pkl
 *.pyc
 __pycache__/
